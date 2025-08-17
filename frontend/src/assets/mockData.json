@@ -1,0 +1,10 @@
+[
+  { "name": "Asteroid-1", "avgDiameterKm": 4.21, "missDistanceKm": 827394 },
+  { "name": "Asteroid-2", "avgDiameterKm": 9.87, "missDistanceKm": 4321890 },
+  { "name": "Asteroid-3", "avgDiameterKm": 1.55, "missDistanceKm": 120394 },
+  { "name": "Asteroid-4", "avgDiameterKm": 7.02, "missDistanceKm": 9832421 },
+  { "name": "Asteroid-1", "avgDiameterKm": 4.21, "missDistanceKm": 827394 },
+  { "name": "Asteroid-2", "avgDiameterKm": 9.87, "missDistanceKm": 4321890 },
+  { "name": "Asteroid-3", "avgDiameterKm": 1.55, "missDistanceKm": 120394 },
+  { "name": "Asteroid-4", "avgDiameterKm": 7.02, "missDistanceKm": 9832421 }
+]
