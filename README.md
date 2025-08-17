@@ -32,8 +32,8 @@ _Temp deployment:_ https://bounce.invoicegpt.app/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/nasa-asteroid-radar.git
-cd nasa-asteroid-radar
+git clone https://github.com/blake214/bounce.git
+cd bounce
 ```
 
 ### 2. Set Up Environment Variables
