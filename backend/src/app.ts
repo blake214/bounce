@@ -12,7 +12,7 @@ import path from 'path'
 const app: Application = express()
 
 // Security HTTP headers
-app.use(helmet())
+app.use(helmet({ contentSecurityPolicy: false }))
 
 // CORS
 app.use(cors({ origin: '*', credentials: true }))

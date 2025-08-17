@@ -4,7 +4,10 @@ export type FetchAsteroidsParams = {
   signal?: AbortSignal
 }
 
-const apiKey = 'http://localhost:3000/api/v1/nasa'
+// const apiKey = 'https://bounce.invoicegpt.app/api/v1/nasa'
+// const apiKey = 'http://localhost:3000/api/v1/nasa'
+
+const apiKey = '/api/v1/nasa'
 const REQUEST_TIMEOUT_MS = 10_000
 
 // ---------------- Helpers
@@ -43,7 +46,9 @@ export async function fetchAsteroids(
   const end = toDateStringUTC(params.end)
 
   // Build URL safely
-  const url = new URL(apiKey)
+  const url = apiKey.startsWith('http')
+    ? new URL(apiKey)
+    : new URL(apiKey, window.location.origin)
   url.searchParams.set('start_date', start)
   url.searchParams.set('end_date', end)
 

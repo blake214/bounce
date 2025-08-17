@@ -46,3 +46,5 @@ backend/.env.*
 
 # Test snapshots (optional)
 *.snap
+
+README.private.md

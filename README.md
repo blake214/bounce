@@ -2,7 +2,7 @@
 
 A creative, full-stack web application that explores asteroid proximity data using NASA's Open APIs. Built with a React frontend and a Node.js (Express) backend, this interactive dashboard visualizes near-Earth objects in an engaging and intuitive way.
 
-_Temp deployment:_ https://invoicegpt.app/bounce
+_Temp deployment:_ https://bounce.invoicegpt.app/
 
 ![screenshot](screenshot.png)
 
